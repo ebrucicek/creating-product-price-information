@@ -1,0 +1,1 @@
+# Ürün Fiyat Bilgisi Oluşturma Projesi Bu Repo'da
