@@ -1,13 +1,13 @@
-let name = prompt(`Adınız Nedir?`);
+let productName = `Beyaz Bisiklet Yaka Tişört`;
+let unitPrice = 1000;
+let number = 1;
+let discountRate = 0.2;
 
-let age = prompt(`Yaşınız Nedir?`);
+let totalPrice = unitPrice * number;
+console.log(`Ürün Toplam Fiyatı: ${totalPrice}₺`);
 
-const lagelAge = 18;
-let student = lagelAge > age;
+let discountPrice = totalPrice * discountRate;
+console.log(`İndirim Tutarı: ${discountPrice}₺`);
 
-console.log(
-  `İsim: ${name} Yaş: ${Number(age)} Öğrenci mi: ${student}`);
-
-let nextAge = Number(age) + 5;
-
-console.log(`5 yıl sonraki yaş: ${nextAge}`);
+let discountedTotalPrice = totalPrice - discountPrice;
+console.log(`İndirimli Toplam Fiyat: ${discountedTotalPrice}₺`);
